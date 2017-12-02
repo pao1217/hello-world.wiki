@@ -1,6 +1,4 @@
-Welcome to the hello-world wiki!
+GitHubの使用方法
 
-# The way of using github
-
-1. start github project
-2. commit github
+1. 新しいプロジェクトの追加
+2. プロジェクトの更新
